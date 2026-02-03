@@ -53,7 +53,7 @@ http-body-util = { version = "~0.1" }
 iceberg = { workspace = true }
 iceberg-ext = { path = "../iceberg-ext", features = ["axum"] }
 itertools = { workspace = true }
-jsonwebtoken = "9.3.0"
+jsonwebtoken = "10.3.0"
 jwks_client_rs = { workspace = true }
 kube = { workspace = true }
 lazy-regex = { workspace = true }
